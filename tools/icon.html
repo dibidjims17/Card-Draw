@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 1024px;
+    height: 1024px;
+    overflow: hidden;
+    background: linear-gradient(160deg, #1C1C22 0%, #121216 100%);
+  }
+  .stage {
+    position: relative;
+    width: 1024px;
+    height: 1024px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .fan {
+    position: relative;
+    width: 420px;
+    height: 420px;
+  }
+  .card {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 210px;
+    height: 294px;
+    margin-left: -105px;
+    margin-top: -147px;
+    background: #FFFFFF;
+    border: 13px solid #FF7A29;
+    border-radius: 30px;
+    box-shadow: 0 14px 30px rgba(0,0,0,0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform-origin: 50% 78%;
+  }
+  .card svg { width: 106px; height: 106px; stroke-width: 2.4; }
+  .c0 svg { stroke: #F43F5E; }
+  .c1 svg { stroke: #FF7A29; }
+  .c2 svg { stroke: #FFB020; }
+  .c3 svg { stroke: #FF7A29; }
+  .c4 svg { stroke: #F43F5E; }
+  .c0 { transform: translateX(-230px) rotate(-26deg); z-index: 3; }
+  .c1 { transform: translateX(-135px) rotate(-13deg); z-index: 4; }
+  .c2 { transform: rotate(0deg);                      z-index: 5; }
+  .c3 { transform: translateX(135px) rotate(13deg);   z-index: 4; }
+  .c4 { transform: translateX(230px) rotate(26deg);   z-index: 3; }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="fan">
+      <div class="card c0"><i data-lucide="heart" stroke="#F43F5E"></i></div>
+      <div class="card c1"><i data-lucide="flame" stroke="#FF7A29"></i></div>
+      <div class="card c2"><i data-lucide="sparkles" stroke="#FFB020"></i></div>
+      <div class="card c3"><i data-lucide="zap" stroke="#FF7A29"></i></div>
+      <div class="card c4"><i data-lucide="star" stroke="#F43F5E"></i></div>
+    </div>
+  </div>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>

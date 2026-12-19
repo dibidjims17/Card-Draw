@@ -39,3 +39,13 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# card images (kept out of the public repo)
+assets/Image/
+
+# build artifacts
+*.apk
+*.aab
+
+# local tooling
+.claude/
